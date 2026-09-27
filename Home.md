@@ -16,14 +16,6 @@ Code made easy - cheatsheets, snippets and tools for developers who are just get
 
 ## Technical Articles
 
-### [Trading for Beginners: A Step-by-Step Starter Guide](https://github.com/niceyayale/codernewbie-web/wiki/trading-for-beginners-a-step-by-step-starter-guide)
-
-2026-09-26 | 
-
-[Read full article →](https://niceyayale.github.io/codernewbie-web/blog/trading-for-beginners-a-step-by-step-starter-guide.html)
-
----
-
 ### [Code Cheatsheet: A Practical Guide to Faster Development](https://github.com/niceyayale/codernewbie-web/wiki/code-cheatsheet-a-practical-guide-to-faster-development)
 
 2026-09-26 | 
