@@ -16,7 +16,9 @@ Code made easy - cheatsheets, snippets and tools for developers who are just get
 
 ## Guides & References
 
-*Coming soon.*
+- **[CoderNewbie - Cheatsheets & Snippets FAQ](FAQ)** — This FAQ answers common questions about the cheatsheets, snippets, and developer tools available on the site. 
+- **[CoderNewbie - Cheatsheets & Snippets — Glossary](Glossary)** — A quick reference for common coding terms and utilities found in the [Code made easy - Cheatsheets, Snippets &
+- **[CoderNewbie - Cheatsheets & Snippets — Tools & Use Cases](Tools)** — This page describes the main tool categories available in the [Code made easy - Cheatsheets, Snippets & Tools]
 
 ## Technical Articles
 
