@@ -144,7 +144,7 @@ A: If you keep cheatsheets as markdown files, use `ripgrep` (`rg`) for fast sear
 
 ## About CoderNewbie - Cheatsheets & Snippets
 
-Code made easy - cheatsheets, snippets and tools for developers who are just getting started
+Code made easy - Cheatsheets, Snippets & Tools
 
 ## Links
 
