@@ -16,11 +16,17 @@ Code made easy - Cheatsheets, Snippets & Tools
 
 ## Guides & References
 
-- **[CoderNewbie - Cheatsheets & Snippets FAQ](FAQ)** — This FAQ answers common questions about the cheatsheets, snippets, and developer tools available on the site. 
-- **[CoderNewbie - Cheatsheets & Snippets — Glossary](Glossary)** — A quick reference for common coding terms and utilities found in the [Code made easy - Cheatsheets, Snippets &
-- **[CoderNewbie - Cheatsheets & Snippets — Tools & Use Cases](Tools)** — This page describes the main tool categories available in the [Code made easy - Cheatsheets, Snippets & Tools]
+*Coming soon.*
 
 ## Technical Articles
+
+### [静态博客部署实战：一份构建，六个免费平台同步上线](https://github.com/niceyayale/codernewbie-web/wiki/静态博客部署实战-一份构建-六个免费平台同步上线)
+
+2026-11-19 | 
+
+[Read full article →](https://niceyayale.github.io/codernewbie-web/blog/静态博客部署实战-一份构建-六个免费平台同步上线.html)
+
+---
 
 ### [Code Cheatsheet: A Practical Guide to Faster Development](https://github.com/niceyayale/codernewbie-web/wiki/code-cheatsheet-a-practical-guide-to-faster-development)
 
