@@ -4,6 +4,7 @@
 
 **Articles**
 
+- [静态博客部署实战：一份构建，六个免费平台同步上线](https://github.com/niceyayale/codernewbie-web/wiki/静态博客部署实战-一份构建-六个免费平台同步上线)
 - [Code Cheatsheet: A Practical Guide to Faster Development](https://github.com/niceyayale/codernewbie-web/wiki/code-cheatsheet-a-practical-guide-to-faster-development)
 
 **Guides**
